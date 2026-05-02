@@ -1,0 +1,55 @@
+<!DOCTYPE html> <!-- Informa ao navegador que este arquivo usa HTML5. -->
+<html lang="pt-BR"> <!-- Inicia o documento HTML e define o idioma como portugues do Brasil. -->
+
+<head> <!-- Abre a area de configuracoes da pagina (nao aparece no conteudo visivel). -->
+  <meta charset="UTF-8"> <!-- Permite usar acentos e caracteres especiais corretamente. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Ajusta a largura para funcionar bem em celular e desktop. -->
+  <title>Barbearia Black</title> <!-- Define o nome exibido na aba do navegador. -->
+
+  <link rel="stylesheet" href="style.css"> <!-- Conecta este HTML ao arquivo de estilos CSS. -->
+</head> <!-- Fecha a area de configuracoes. -->
+
+<body> <!-- Abre a area de conteudo visivel da pagina. -->
+
+  <header> <!-- Cabecalho principal do site. -->
+    <h1>Barbearia Black</h1> <!-- Titulo principal da pagina (mais importante para leitura e SEO). -->
+    <p>Brasília - DF</p> <!-- Texto secundario com a localizacao da barbearia. -->
+  </header> <!-- Fecha o cabecalho. -->
+
+  <section class="hero"> <!-- Secao de destaque inicial com a oferta principal. -->
+    <h2>Corte + Barba por R$39</h2> <!-- Titulo da promocao exibida em destaque. -->
+    <p>Visual renovado no mesmo dia.</p> <!-- Frase curta de apoio para reforcar o beneficio. -->
+
+    <a class="botao" href="https://wa.me/5561986527228" target="_blank">
+      <!-- Link de acao que abre conversa no WhatsApp em nova aba. -->
+      Agendar pelo WhatsApp <!-- Texto visivel dentro do botao/link. -->
+    </a> <!-- Fecha o link do botao. -->
+  </section> <!-- Fecha a secao de destaque. -->
+
+  <section class="servicos"> <!-- Secao com os servicos oferecidos pela barbearia. -->
+    <h2>Serviços</h2> <!-- Titulo da secao de servicos. -->
+
+    <div class="cards"> <!-- Container que agrupa os cards lado a lado. -->
+      <div class="card"> <!-- Card do primeiro servico. -->
+        <h3>Corte</h3> <!-- Nome do primeiro servico. -->
+        <p>Estilo moderno</p> <!-- Descricao curta do primeiro servico. -->
+      </div> <!-- Fecha o primeiro card. -->
+
+      <div class="card"> <!-- Card do segundo servico. -->
+        <h3>Barba</h3> <!-- Nome do segundo servico. -->
+        <p>Acabamento profissional</p> <!-- Descricao curta do segundo servico. -->
+      </div> <!-- Fecha o segundo card. -->
+    </div> <!-- Fecha o container de cards. -->
+  </section> <!-- Fecha a secao de servicos. -->
+
+  <footer> <!-- Rodape da pagina. -->
+    <p>© <span id="ano"></span> Barbearia Black</p>
+    <!-- Texto de copyright; o ano sera inserido automaticamente pelo JavaScript. -->
+
+    <script src="script.js"></script> <!-- Importa o JavaScript que preenche o ano atual no span de id="ano". -->
+  </footer> <!-- Fecha o rodape. -->
+
+</body> <!-- Fecha a area visivel do documento. -->
+
+</html> <!-- Fecha o documento HTML. -->
